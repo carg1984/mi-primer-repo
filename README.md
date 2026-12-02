@@ -6,10 +6,12 @@ Construye la imagen:
 docker build -t hola-mundo-python .
 ```
 
-Ejecuta el contenedor:
+Ejecuta el contenedor y publica el puerto 8000:
 
 ```bash
-docker run --rm hola-mundo-python
+docker run --rm -p 8000:8000 hola-mundo-python
 ```
 
-La salida será `Hola mundo`.
+Envía una solicitud GET a `http://localhost:8000/` (por ejemplo, abre la URL
+en un navegador o ejecuta `curl http://localhost:8000/`). La respuesta será
+`Hola mundo con Python`.
