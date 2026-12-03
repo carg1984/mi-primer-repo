@@ -3,7 +3,7 @@ name: Build Docker image
 on:
   push:
     branches:
-      - main
+      - master
 
 permissions:
   contents: read
@@ -16,4 +16,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build image
-        run: docker build --tag hola-mundo-python:${{ github.sha }} .
+        run: docker build --tag hola-mundo-python1:${{ github.sha }} .
