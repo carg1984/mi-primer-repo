@@ -1,12 +1,12 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: deployment
+  name: mi-segunda-imagen
   namespace: vm-alumno-32
   labels:
     app: mi-segunda-imagen
 spec:
-  replicas: 20
+  replicas: 1
   selector:
     matchLabels:
       app: mi-segunda-imagen
