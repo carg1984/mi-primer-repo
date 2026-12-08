@@ -19,9 +19,9 @@ jobs:
         run: docker login -u carg1984 -p ${{ secrets.DOCKERHUB_PATH }}
       
       - name: Build image
-        run: docker build -t carg1984/mi-segunda-imagen:${{ github.run_id }} -t carg1984/mi-segunda-imagen:latest .
+        run: |
+          docker build -t carg1984/mi-segunda-imagen:${{ github.run_id }} .
 
       - name: Push image
         run: |
           docker push carg1984/mi-segunda-imagen:${{ github.run_id }}
-          docker push carg1984/mi-segunda-imagen:latest

@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: mi-segunda-imagen
+  namespace: vm-alumno-32
+  labels:
+    app: mi-segunda-imagen
+spec:
+  containers:
+    - name: mi-segunda-imagen
+      image: carg1984/mi-segunda-imagen:47019869914
+      ports:
+        - containerPort: 8080
