@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Pod
 metadata:
   name: mi-segunda-imagen
-  namespace: vm-alumno-32
+  namespace: carg1984-dev
   labels:
     app: mi-segunda-imagen
 spec:

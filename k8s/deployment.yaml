@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: mi-segunda-imagen
-  namespace: vm-alumno-32
+  namespace: carg1984-dev
   labels:
     app: mi-segunda-imagen
 spec:
